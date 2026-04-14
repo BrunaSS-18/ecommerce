@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    background-color: rgb(236, 160, 173);
+}
+
+.container {
+    margin: 40px 80px;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.menu span {
+    margin-right: 20px;
+    color: #fff;
+}
+
+.novoProd {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    background-color: #94414f;
+    color: aliceblue;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+h1{
+    color:#fff;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.item {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin: 0 auto;
+}
+
+.item img {
+    height: 220px;
+    margin: 0 auto;
+}
+
+.imagem {
+    display: flex;
+}
+
+.conteudo {
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nome {
+    font-weight: bold;
+    margin: 5px;
+}
+
+.preco {
+    margin: 8px;
+    color: black;
+    font-weight: bold;
+}
+
+.descricao {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.4;
+    text-align: center;
+    font-weight: bold;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div class="container">
+    <header class="topo">
+        <div class="menu">
+            <span>Todos os Produtos</span>
+            <span>📦 Meus Produtos</span>
+        </div>
+        <div class="novoProd">
+            <button>Novo Produto</button>
+            <p>👤</p>
+        </div>
+    </header>
+
+    <h1>Meus Produtos</h1>
+
+    <div class="grid">
+        <div class="item" th:each = "produto : ${lista}">
+            <div class="imagem"><img th:src="@{${produto.imagemURL}}"></div>
+
+            <div class="conteudo">
+                <p th:text = "${produto.nome}" class="nome"></p>
+                <p th:text = " 'R$' + ${produto.preco}" class="preco"></p>
+            </div>
+            <p th:text = "${produto.descricao}" class="descricao"></p>
+        </div>
+</body>
+</html>
